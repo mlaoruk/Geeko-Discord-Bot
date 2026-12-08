@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "alarmingjuicyjavabeans"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+replit = "^2.0.0"
+youtube-dl = "^2021.3.14"
+aiohttp = "^3.7.4"
+discord = "^1.0.1"
+flask = "^1.1.2"
+pyfiglet = "^0.8.post1"
+
+[tool.poetry.dev-dependencies]
+
+[build-system]
+requires = ["poetry>=0.12"]
+build-backend = "poetry.masonry.api"
